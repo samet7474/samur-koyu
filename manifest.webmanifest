@@ -1,0 +1,12 @@
+{
+  "name": "Samur Koyu",
+  "short_name": "Samur Koyu",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf3ea",
+  "theme_color": "#bfe6f2",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
